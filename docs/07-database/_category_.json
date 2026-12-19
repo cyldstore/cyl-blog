@@ -1,0 +1,9 @@
+{
+    "label":  "数据库",
+    "position":  8,
+    "collapsed":  true,
+    "link":  {
+                 "type":  "generated-index",
+                 "description":  "数据库相关知识与学习笔记。"
+             }
+}

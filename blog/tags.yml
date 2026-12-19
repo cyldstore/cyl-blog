@@ -1,0 +1,49 @@
+learning:
+  label: 学习记录
+  permalink: /learning
+  description: 日常学习记录与成长总结
+
+computer-science:
+  label: 计算机基础
+  permalink: /computer-science
+  description: 计算机科学基础知识
+
+mathematics:
+  label: 数学
+  permalink: /mathematics
+  description: 数学基础与应用
+
+frontend:
+  label: 前端开发
+  permalink: /frontend
+  description: 前端技术与开发实践
+
+backend:
+  label: 后端开发
+  permalink: /backend
+  description: 后端技术与开发实践
+
+fullstack:
+  label: 全栈开发
+  permalink: /fullstack
+  description: 全栈开发学习与实践
+
+ai:
+  label: 人工智能
+  permalink: /ai
+  description: AI 应用与 Agent 开发
+
+engineering:
+  label: 软件工程
+  permalink: /engineering
+  description: 软件工程与工程化实践
+
+project:
+  label: 项目实践
+  permalink: /project
+  description: 项目开发与技术复盘
+
+review:
+  label: 学习复盘
+  permalink: /review
+  description: 阶段性学习总结

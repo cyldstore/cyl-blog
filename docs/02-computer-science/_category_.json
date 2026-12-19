@@ -1,0 +1,9 @@
+{
+    "label":  "计算机基础",
+    "position":  3,
+    "collapsed":  true,
+    "link":  {
+                 "type":  "generated-index",
+                 "description":  "计算机基础相关知识与学习笔记。"
+             }
+}

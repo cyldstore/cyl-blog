@@ -1,0 +1,9 @@
+{
+    "label":  "AI 编程工具",
+    "position":  13,
+    "collapsed":  true,
+    "link":  {
+                 "type":  "generated-index",
+                 "description":  "AI 编程工具相关知识与学习笔记。"
+             }
+}

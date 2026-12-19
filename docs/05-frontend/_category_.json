@@ -1,0 +1,9 @@
+{
+    "label":  "前端开发",
+    "position":  6,
+    "collapsed":  true,
+    "link":  {
+                 "type":  "generated-index",
+                 "description":  "前端开发相关知识与学习笔记。"
+             }
+}

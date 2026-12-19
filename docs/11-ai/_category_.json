@@ -1,0 +1,9 @@
+{
+    "label":  "人工智能",
+    "position":  12,
+    "collapsed":  true,
+    "link":  {
+                 "type":  "generated-index",
+                 "description":  "人工智能相关知识与学习笔记。"
+             }
+}

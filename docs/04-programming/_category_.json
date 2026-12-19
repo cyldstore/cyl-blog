@@ -1,0 +1,9 @@
+{
+    "label":  "编程语言",
+    "position":  5,
+    "collapsed":  true,
+    "link":  {
+                 "type":  "generated-index",
+                 "description":  "编程语言相关知识与学习笔记。"
+             }
+}

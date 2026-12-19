@@ -1,0 +1,9 @@
+{
+    "label":  "运维与部署",
+    "position":  10,
+    "collapsed":  true,
+    "link":  {
+                 "type":  "generated-index",
+                 "description":  "运维与部署相关知识与学习笔记。"
+             }
+}
