@@ -5,6 +5,7 @@ import styles from './index.module.css';
 
 type Category = {
   number: string;
+  path: string;
   title: string;
   english: string;
   description: string;
@@ -13,6 +14,7 @@ type Category = {
 const categories: Category[] = [
   {
     number: '01',
+    path: '/docs/computer-science',
     title: '计算机科学',
     english: 'Computer Science',
     description:
@@ -20,6 +22,7 @@ const categories: Category[] = [
   },
   {
     number: '02',
+    path: '/docs/frontend',
     title: '前端开发',
     english: 'Frontend Development',
     description:
@@ -27,6 +30,7 @@ const categories: Category[] = [
   },
   {
     number: '03',
+    path: '/docs/backend',
     title: '后端开发',
     english: 'Backend Development',
     description:
@@ -34,6 +38,7 @@ const categories: Category[] = [
   },
   {
     number: '04',
+    path: '/docs/software-engineering',
     title: '软件工程',
     english: 'Software Engineering',
     description:
@@ -41,6 +46,7 @@ const categories: Category[] = [
   },
   {
     number: '05',
+    path: '/docs/ai',
     title: '人工智能',
     english: 'Artificial Intelligence',
     description:
@@ -48,6 +54,7 @@ const categories: Category[] = [
   },
   {
     number: '06',
+    path: '/docs/projects',
     title: '项目实践',
     english: 'Projects & Practice',
     description:
@@ -134,11 +141,12 @@ function CategorySection(): ReactNode {
 
       <div className={styles.grid}>
         {categories.map((item) => (
-          <article
+          <Link
+            to={item.path}
             key={item.number}
             className={styles.card}>
             <span className={styles.number}>
-              {item.number}
+              {item.number}<span aria-hidden="true" style={{float: "right"}}>→</span>
             </span>
 
             <h3>{item.title}</h3>
@@ -148,7 +156,7 @@ function CategorySection(): ReactNode {
             </div>
 
             <p>{item.description}</p>
-          </article>
+          </Link>
         ))}
       </div>
     </section>

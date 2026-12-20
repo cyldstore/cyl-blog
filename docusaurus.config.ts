@@ -2,11 +2,14 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
+import remarkMath from 'remark-math';
+import rehypeKatex from 'rehype-katex';
+
 const config: Config = {
   // ==================== 站点基本信息 ====================
   title: "CYL's Blog",
   tagline: '记录学习，沉淀知识，持续成长',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/cyl.svg',
 
   future: {
     v4: true,
@@ -29,12 +32,29 @@ const config: Config = {
   },
 
   // ==================== 插件配置 ====================
+  markdown: { mermaid: true },
+  themes: [
+    '@docusaurus/theme-mermaid',
+    [
+      '@easyops-cn/docusaurus-search-local',
+      {
+        hashed: true,
+        language: ['en', 'zh'],
+        indexDocs: true,
+        indexBlog: true,
+        highlightSearchTermsOnTargetPage: true,
+        ignoreCssSelectors: ['.katex-mathml', '.mermaid'],
+      },
+    ],
+  ],
   presets: [
     [
       'classic',
       {
         // 知识库
         docs: {
+          remarkPlugins: [remarkMath],
+          rehypePlugins: [rehypeKatex],
           sidebarPath: './sidebars.ts',
           routeBasePath: 'docs',
           showLastUpdateTime: true,
@@ -43,6 +63,8 @@ const config: Config = {
 
         // 学习日志
         blog: {
+          remarkPlugins: [remarkMath],
+          rehypePlugins: [rehypeKatex],
           blogTitle: '学习日志',
           blogDescription: '记录学习过程、技术思考与成长经历',
           routeBasePath: 'blog',
@@ -73,6 +95,9 @@ const config: Config = {
 
   // ==================== 主题配置 ====================
   themeConfig: {
+    mermaid: {
+      theme: { light: 'neutral', dark: 'dark' },
+    },
     // 明暗主题
     colorMode: {
       defaultMode: 'light',
@@ -186,6 +211,12 @@ const config: Config = {
         'yaml',
         'docker',
         'nginx',
+        'diff',
+        'go',
+        'rust',
+        'graphql',
+        'http',
+        'toml',
       ],
     },
   } satisfies Preset.ThemeConfig,

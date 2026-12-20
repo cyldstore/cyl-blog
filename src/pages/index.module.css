@@ -373,3 +373,13 @@
     transform: none;
   }
 }
+
+.card, .card:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card:focus-visible {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: 4px;
+}
