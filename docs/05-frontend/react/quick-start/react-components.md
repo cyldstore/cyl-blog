@@ -1,49 +1,49 @@
 ---
 id: react-components
-title: React 创建和嵌套组件
+title: 函数组件与组件组合
 sidebar_position: 1
 slug: /frontend/react-components
 ---
 
-学习 React 的第一步，是搞懂页面上的每一块都可以拆成一个独立的「组件」。
+组件把界面拆成有明确职责的单元。函数组件接收一组输入（props），返回描述界面的 React 节点。相同的组件可以在页面中出现多次，每次接收不同的数据。
 
-## 核心概念
+## 组件定义、元素与 DOM
 
-- **组件（Component）**：本质上是一个**返回标签（JSX）的 JavaScript 函数**。
-- **嵌套（Nesting）**：在一个组件的返回值里，像普通 HTML 标签一样使用另一个组件，例如 `<MyButton />`。
+| 层次 | 示例 | 含义 |
+| --- | --- | --- |
+| 组件定义 | `function ArticleTitle(...) { ... }` | 描述如何根据输入生成界面 |
+| React 元素 | `<ArticleTitle title="春游" />` | 描述这一次使用的组件类型和输入 |
+| DOM | `<h2>春游</h2>` | 浏览器中实际呈现标题的节点 |
 
-## 两条最关键的规则
-
-1. **组件名必须以大写字母开头**
-   - 自定义组件：`MyButton`、`MyApp`
-   - 原生 HTML 标签：`<button>`、`<div>`
-   - React 通过首字母大小写区分「自定义组件」和「浏览器原生标签」。
-
-2. **用 `export default` 暴露主组件**
-   - 在一个文件里，通常会用 `export default function MyApp() { ... }` 来指定这个文件的主要组件。
-
-## 最小示例
+## 组合与数据传递
 
 ```jsx
-function MyButton() {
-  return <button>我是一个按钮</button>;
+function ArticleTitle({ title }) {
+  return <h2>{title}</h2>;
 }
 
-export default function MyApp() {
+export default function Archive() {
   return (
-    <div>
-      <h1>欢迎来到我的应用</h1>
-      <MyButton />
-    </div>
+    <section>
+      <h1>文章归档</h1>
+      <ArticleTitle title="春游" />
+      <ArticleTitle title="秋收" />
+    </section>
   );
 }
 ```
 
-## 常见小坑
+`Archive` 决定标题的内容和顺序，`ArticleTitle` 决定单个标题的结构。父组件通过属性传入数据，子组件按只读方式使用这些 props。两个标题共用一份定义，在界面中各自占据一个位置。
 
-- 把自定义组件写成 `myButton`，React 会把它当成普通的 HTML 标签，组件函数不会按预期工作。
-- 编写组件返回值时注意 `return` 拼写。
+## 组件边界
+
+- JSX 将小写开头的标签名当作宿主元素名，大写开头的名称可以引用当前作用域中的组件。因此 `<ArticleTitle />` 会引用上面的函数，`<article>` 则对应 HTML 元素。
+- 组件可以返回元素、文本、节点数组或 `null`。返回值取决于要呈现的内容。
+- 组件在模块顶层定义，在其他组件的 JSX 中嵌套使用。若把组件函数定义在父组件内部，父组件每次渲染都会创建新的函数，可能导致子组件状态重置。
+- `export default` 和具名导出都可用于共享组件。只在当前文件使用的组件可以像示例中的 `ArticleTitle` 一样保持局部可见。
+
+大量同构数据可以用[列表渲染](/docs/frontend/react-rendering-lists)替代重复标签。
 
 ## 参考资料
 
-- [React 官方中文文档 - 快速入门](https://zh-hans.react.dev/learn)（「创建和嵌套组件」）
+[React 官方文档 · 函数组件与组件组合](https://zh-hans.react.dev/learn/your-first-component)

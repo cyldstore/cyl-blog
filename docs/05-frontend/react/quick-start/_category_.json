@@ -1,9 +1,9 @@
 {
-  "label": "快速入门",
-  "position": 1,
+  "label": "界面渲染基础",
+  "position": 2,
   "collapsed": false,
   "link": {
     "type": "generated-index",
-    "description": "React 官方文档「快速入门」章节笔记。"
+    "description": "组件如何组织界面，JSX 如何表达数据，以及如何控制内容的显示、样式和列表身份。"
   }
 }

@@ -6,12 +6,7 @@ sidebar_position: 1
 slug: /intro
 ---
 
-# 欢迎来到我的知识库
-
-这里记录我在计算机科学、软件开发以及人工智能领域的学习与实践。
-
-从计算机基础出发，逐步建立完整的软件工程知识体系，
-并通过持续的编码实践，将理论知识转化为解决实际问题的能力。
+按主题查阅概念、工作原理、实现示例和适用边界。个人学习过程与复盘收录在[学习日志](/blog)。
 
 ## 按主题阅读
 
@@ -26,9 +21,9 @@ slug: /intro
 
 ### 应用开发
 
-- **前端开发** · [12 周前端主线学习路线（2026.12—2027.03）](/docs/frontend/12-week-roadmap)
-  - **React** · [用 React 展示课程进度](./05-frontend/react/guide.md)
-    - **快速入门**：[创建和嵌套组件](/docs/frontend/react-components) · [使用 JSX 编写标签](/docs/frontend/jsx-markup) · [添加样式](/docs/frontend/react-adding-styles) · [显示数据](/docs/frontend/react-displaying-data)
+- **前端开发** · [React 界面渲染](./05-frontend/react/guide.md) · [前端知识路线与参考资料](/docs/frontend/12-week-roadmap)
+  - 结构与表达 · [组件组合](/docs/frontend/react-components) · [JSX 与 Fragment](/docs/frontend/jsx-markup) · [数据展示](/docs/frontend/react-displaying-data) · [样式](/docs/frontend/react-adding-styles)
+  - 渲染逻辑 · [条件渲染](/docs/frontend/react-conditional-rendering) · [列表渲染与 key](/docs/frontend/react-rendering-lists)
 - **后端开发** · [一次课程查询经过哪些层](./06-backend/guide.md)
 - **数据库** · [让课程列表的顺序可重复](./07-database/guide.md)
 
