@@ -20,6 +20,7 @@ slug: /intro
 
 - **数学基础** · [用等差数列计算循环次数](./01-mathematics/guide.md)
 - **计算机基础** · [从磁盘到屏幕，一份笔记如何被打开](./02-computer-science/guide.md)
+  - [从磁盘到 CPU，一段 JavaScript 经历了什么](./02-computer-science/computer-system-overview.md)
 - **数据结构与算法** · [用栈理解撤销操作](./03-data-structures/guide.md)
 - **编程语言** · [区分 map 的两层返回值](./04-programming/guide.md)
 
