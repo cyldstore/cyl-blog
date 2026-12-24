@@ -1,7 +1,7 @@
 ---
 title: 用 React 展示课程进度
 slug: /frontend
-sidebar_position: 1
+sidebar_position: 2
 ---
 
 一张课程卡片只需要知道标题和完成比例。由父组件提供数据，卡片负责显示。

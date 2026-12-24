@@ -1,7 +1,7 @@
 ---
 id: 12-week-roadmap
 title: 12 周前端主线学习路线（2026.12—2027.03）
-sidebar_position: 2
+sidebar_position: 1
 slug: /frontend/12-week-roadmap
 ---
 
@@ -33,6 +33,7 @@ slug: /frontend/12-week-roadmap
 
 - [ ] **第 1 周（12.26–01.03）**
   - 主线：[React 官方中文文档 - 快速入门](https://zh-hans.react.dev/learn)（井字棋之前的部分）
+    - *进度（2026-12-24）*：已完成「创建和嵌套组件」「使用 JSX 编写标签」「添加样式」「显示数据」，笔记见 [创建和嵌套组件](/docs/frontend/react-components)、[JSX 编写标签](/docs/frontend/jsx-markup)、[添加样式](/docs/frontend/react-adding-styles)、[显示数据](/docs/frontend/react-displaying-data)
   - 支线：[CS自学社区 CS50x 中文讲义](https://www.learncs.site/) → Week 0
 - [ ] **第 2 周（01.04–01.10）**
   - 主线：[React 官方中文文档](https://zh-hans.react.dev/learn) →「描述 UI」前半（组件、JSX、大括号）

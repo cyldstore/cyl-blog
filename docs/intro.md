@@ -26,8 +26,9 @@ slug: /intro
 
 ### 应用开发
 
-- **前端开发** · [用 React 展示课程进度](./05-frontend/guide.md)
-  - [12 周前端主线学习路线（2026.12—2027.03）](/docs/frontend/12-week-roadmap)
+- **前端开发** · [12 周前端主线学习路线（2026.12—2027.03）](/docs/frontend/12-week-roadmap)
+  - **React** · [用 React 展示课程进度](./05-frontend/react/guide.md)
+    - **快速入门**：[创建和嵌套组件](/docs/frontend/react-components) · [使用 JSX 编写标签](/docs/frontend/jsx-markup) · [添加样式](/docs/frontend/react-adding-styles) · [显示数据](/docs/frontend/react-displaying-data)
 - **后端开发** · [一次课程查询经过哪些层](./06-backend/guide.md)
 - **数据库** · [让课程列表的顺序可重复](./07-database/guide.md)
 

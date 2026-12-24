@@ -1,0 +1,9 @@
+{
+  "label": "React",
+  "position": 2,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "React 核心概念、组件开发与工程实践。"
+  }
+}
