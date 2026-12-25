@@ -1,0 +1,8 @@
+{
+  "label": "事件与状态",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "从用户操作到界面更新，理解事件处理函数与组件状态的分工。"
+  }
+}

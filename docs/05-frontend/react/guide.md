@@ -11,11 +11,16 @@ React 组件根据输入描述界面。数据变化引发重新渲染时，React
 | 问题 | 相关概念 |
 | --- | --- |
 | 如何划分界面职责并复用结构？ | [函数组件与组件组合](/docs/frontend/react-components) |
+| 子组件如何保留状态和跨文件复用？ | [组件定义与模块导入导出](/docs/frontend/react-modules) |
 | 如何组合多个节点而不增加 DOM 层级？ | [JSX 语法与 Fragment](/docs/frontend/jsx-markup) |
 | 如何把数据放入文本、属性和子节点？ | [JSX 表达式与数据展示](/docs/frontend/react-displaying-data) |
 | 固定样式与动态数值如何分工？ | [CSS 类与动态内联样式](/docs/frontend/react-adding-styles) |
 | 数据缺失或条件变化时显示什么？ | [条件渲染](/docs/frontend/react-conditional-rendering) |
 | 数据重排后如何识别原来的行？ | [列表渲染与 key](/docs/frontend/react-rendering-lists) |
+| 如何在点击时执行操作？ | [事件处理函数与调用时机](/docs/frontend/react-events) |
+| 为什么同一组件的多个实例可以独立更新？ | [组件状态与界面更新](/docs/frontend/react-state) |
+| 为什么 useState 要在顶层调用？ | [Hook 与调用顺序](/docs/frontend/react-hooks) |
+| 如何让多个组件同步更新？ | [状态提升与组件间数据共享](/docs/frontend/react-lifting-state) |
 
 ## 综合示例：文章目录
 

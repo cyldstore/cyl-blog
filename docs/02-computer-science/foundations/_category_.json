@@ -1,0 +1,9 @@
+{
+  "label": "信息表示与算法基础",
+  "position": 3,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "从比特如何表示数据，到算法如何利用数据的顺序缩小搜索范围。"
+  }
+}

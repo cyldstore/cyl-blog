@@ -16,14 +16,16 @@ slug: /intro
 - **数学基础** · [用等差数列计算循环次数](./01-mathematics/guide.md)
 - **计算机基础** · [从磁盘到屏幕，一份笔记如何被打开](./02-computer-science/guide.md)
   - [从磁盘到 CPU，一段 JavaScript 经历了什么](./02-computer-science/computer-system-overview.md)
+  - [二进制与字符编码](./02-computer-science/foundations/binary-encoding.md) · [二分查找与有序区间](./02-computer-science/foundations/binary-search.md)
 - **数据结构与算法** · [用栈理解撤销操作](./03-data-structures/guide.md)
 - **编程语言** · [区分 map 的两层返回值](./04-programming/guide.md)
 
 ### 应用开发
 
 - **前端开发** · [React 界面渲染](./05-frontend/react/guide.md) · [前端知识路线与参考资料](/docs/frontend/12-week-roadmap)
-  - 结构与表达 · [组件组合](/docs/frontend/react-components) · [JSX 与 Fragment](/docs/frontend/jsx-markup) · [数据展示](/docs/frontend/react-displaying-data) · [样式](/docs/frontend/react-adding-styles)
+  - 结构与表达 · [组件组合](/docs/frontend/react-components) · [组件与模块](/docs/frontend/react-modules) · [JSX 与 Fragment](/docs/frontend/jsx-markup) · [数据展示](/docs/frontend/react-displaying-data) · [样式](/docs/frontend/react-adding-styles)
   - 渲染逻辑 · [条件渲染](/docs/frontend/react-conditional-rendering) · [列表渲染与 key](/docs/frontend/react-rendering-lists)
+  - 交互逻辑 · [事件处理函数](/docs/frontend/react-events) · [组件状态与界面更新](/docs/frontend/react-state) · [Hook 调用规则](/docs/frontend/react-hooks) · [状态提升](/docs/frontend/react-lifting-state)
 - **后端开发** · [一次课程查询经过哪些层](./06-backend/guide.md)
 - **数据库** · [让课程列表的顺序可重复](./07-database/guide.md)
 
