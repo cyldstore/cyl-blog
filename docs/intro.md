@@ -31,7 +31,7 @@ slug: /intro
 
 ### 工程与系统
 
-- **软件工程** · [把故障复现步骤写成回归测试](./08-software-engineering/guide.md)
+- **软件工程** · [把故障复现步骤写成回归测试](./08-software-engineering/guide.md) · [Shell 命令查找、路径与重定向](./08-software-engineering/shell/shell-basics.md)
 - **运维与部署** · [在本地预览生产构建](./09-devops/guide.md)
 - **系统设计** · [缓存命中后，数据什么时候更新](./10-system-design/guide.md)
 

@@ -15,8 +15,8 @@ slug: /frontend/12-week-roadmap
   - 主线：[React 官方中文文档 - 快速入门](https://zh-hans.react.dev/learn)（井字棋之前的部分）
   - 支线：[CS自学社区 CS50x 中文讲义](https://www.learncs.site/) → Week 0
 - **第 2 周**
-  - 主线：[React 官方中文文档](https://zh-hans.react.dev/learn) →「描述 UI」前半（组件、JSX、大括号）
-  - 支线：[MIT Missing Semester 中文讲义](https://missing-semester-cn.github.io/) → 第 1 讲（课程概览与 Shell）
+  - 主线：[React 官方中文文档](https://zh-hans.react.dev/learn) →「描述 UI」前半（组件、JSX、大括号） · 已完成阅读，参见 [JSX 表达式与数据展示](./react/quick-start/react-displaying-data.md)
+  - 支线：[MIT Missing Semester 中文讲义](https://missing-semester-cn.github.io/) → 第 1 讲（课程概览与 Shell） · 已完成阅读，参见 [Shell 基础](../08-software-engineering/shell/shell-basics.md)
 - **第 3 周**
   - 主线：[React 官方中文文档](https://zh-hans.react.dev/learn) →「描述 UI」后半（Props、条件渲染、列表渲染、保持组件纯粹）
   - 支线：[小林 coding](https://xiaolincoding.com/) → 图解网络「键入网址到网页显示，期间发生了什么？」

@@ -30,6 +30,10 @@ function Author({ user }) {
 | `style={avatarStyle}` | 将对象交给 style 属性处理 |
 | `{user.posts.length + 1}` | 先做加法，再显示数值 |
 
+如果把图片属性改成 `alt={"user.name"}`，得到的仍是固定文本 `user.name`。大括号中的表达式是字符串字面量。去掉内部引号写成 `alt={user.name}`，才会读取对象属性，得到「林青」。
+
+把示例中的样式直接写成 `style={{ width: user.size, height: user.size }}`，外层大括号标记 JSX 表达式，内层大括号创建对象。提前把对象存入 `avatarStyle` 后，使用处只需要一层大括号。
+
 ## 哪些值可以直接显示
 
 - 字符串和数字会作为文本显示，包括数字 `0`。
